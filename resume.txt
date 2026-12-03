@@ -2,7 +2,7 @@ ARYAN RAJ
 B.Tech Computer Science and Engineering Student
 
 Location: New Delhi, India
-Email: abc@example.com
+Email: raj.productivity@gmail.com
 
 PROFILE
 Third-year B.Tech Computer Science and Engineering student at Guru Gobind Singh
@@ -34,10 +34,6 @@ Local Storage functionality.
 Expense Tracker
 A finance dashboard for recording income and expenses, calculating balances,
 and reviewing transaction history and category summaries.
-
-PROFESSIONAL LINKS
-LinkedIn: Not provided
-GitHub: Not provided
 
 NOTE
 Add verified LinkedIn and GitHub profile URLs and update this profile with
